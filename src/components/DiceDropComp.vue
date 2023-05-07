@@ -15,6 +15,9 @@ export default {
   },
   
   methods: {
+    changed(sel) {
+        this.$emit('modify', sel);
+    }
   },
 
   computed: {
@@ -23,7 +26,7 @@ export default {
 </script>
 
 <template>
-  <select>
+  <select v-model="selected" @select="changed">
     <option class="select select-bordered" v-for="die in dice">{{ die.name }}</option>
   </select>
 </template>
