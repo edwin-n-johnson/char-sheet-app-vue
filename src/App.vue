@@ -1,11 +1,6 @@
 <script>
-import ConceptComp from './components/ConceptComp.vue'
-import RaceComp from './components/RaceComp.vue'
-import HindrancesComp from './components/HindrancesComp.vue'
-import TraitsComp from './components/TraitsComp.vue'
-//import EdgesComp from './EdgesComp.vue'
-//import GearComp from './GearComp.vue'
-import AttributesDisp from './components/AttributesDisp.vue'
+import AttributesGroup from './components/AttributesGroup.vue'
+import Profile from './components/Profile.vue'
 
 export default {
   data() {
@@ -99,13 +94,8 @@ export default {
   },
   
   components: {
-    ConceptComp,
-    RaceComp,
-    HindrancesComp,
-    TraitsComp,
-    //EdgesComp,
-    //GearComp,
-    AttributesDisp,
+    AttributesGroup,
+    Profile,
   },
   
   methods: {
@@ -118,30 +108,8 @@ export default {
 
 <template>
   <div class="grid grid-cols-3">
-      <div><AttributesDisp :character="CHARACTER" /></div>
+      <div><AttributesGroup :character="CHARACTER" /></div>
+      <div><Profile :character="CHARACTER" /></div>
   </div>
-
-  <div v-if="false">
-
-    <div class="flex flex-col">
-      <div class="navbar bg-base-100 place-items-center">
-        <a class="btn btn-ghost normal-case text-xl">Concept</a>
-        <a class="btn btn-ghost normal-case text-xl">Race</a>
-        <a class="btn btn-ghost normal-case text-xl">Hindrances</a>
-        <a class="btn btn-ghost normal-case text-xl">Traits</a>
-        <a class="btn btn-ghost normal-case text-xl">Edges</a>
-      </div>
-
-      <div class="divider"></div>
-
-      <div class="bg-base-100 place-items-center">
-        <ConceptComp />
-        <RaceComp />
-        <HindrancesComp :options="HINDRANCES_TEST"/>
-        <TraitsComp />
-      </div>
-    </div>
-  </div>
-
 
 </template>

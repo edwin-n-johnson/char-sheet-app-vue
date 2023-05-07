@@ -19,6 +19,8 @@ export default {
 </script>
 
 <template>
-  <div class="grid grid-col">{{ name }}</div>
-  <div class="grid grid-col">{{ value }}</div>
+  <div class="grid grid-cols-2 gap-4">
+    <div>{{ name }}</div>
+    <div>{{ value }}</div>
+  </div>
 </template>
