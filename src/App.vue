@@ -107,9 +107,17 @@ export default {
 </script>
 
 <template>
-  <div class="grid grid-cols-3">
-      <div><AttributesGroup :character="CHARACTER" /></div>
-      <div><Profile :character="CHARACTER" /></div>
+  <div class="grid grid-flow-row auto-rows-max gap-4">
+    <div class="grid grid-cols-3 gap-4">
+        <div><AttributesGroup :character="CHARACTER" /></div>
+        <div><Profile :character="CHARACTER" /></div>
+        <div>Put image here</div>
+    </div>
+    <div class="grid grid-cols-3 gap-4">
+        <div>Skills go here</div>
+        <div>Computed values go here</div>
+        <div>Put image here</div>
+    </div>
   </div>
 
 </template>
